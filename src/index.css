@@ -1,0 +1,19 @@
+.box1 {
+  height: 30px;
+  width: 30px;
+  background-color: red ;
+}
+.box2 {
+   height: 30px;
+  width: 30px;
+  background-color:blue ;
+}
+.box3{
+   height: 30px;
+  width: 30px;
+  background-color: green ;
+}
+.totalBox{
+  display: flex;
+  gap: 10px ;
+}
